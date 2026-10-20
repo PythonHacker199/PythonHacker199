@@ -1,8 +1,8 @@
 <h1 align="center">Hi, I'm Suprabha 👋</h1>
 
 <p align="center">
-  <b>First-year ECS student at RCOEM · Self-taught full-stack developer · Freelancer since before college</b><br/>
-  I build and ship real products: PWAs, AI-integrated apps, and backends that other people's frontends depend on.
+  <b>First-year ECS student at RCOEM · Self-taught full-stack developer</b><br/>
+  I build and ship real products: PWAs, AI-integrated apps, backends, and Python trading systems.
 </p>
 
 <p align="center">
@@ -16,9 +16,10 @@
 ### ⚡ Quick Facts
 
 - 🎓 **Electronics & Computer Science Engineering**, Shri Ramdeobaba College of Engineering and Management (RCOEM), Nagpur
-- 💼 **Paid freelance work** before starting college
-- 🏆 **Hackathons:** building for the GDG Civic-Tech program (team, backend lead) and the IBM Bob 2.0 hackathon on lablab.ai (solo)
-- 🌱 **Currently sharpening:** C, Python, data structures & algorithms, competitive programming
+- 🏆 **Hackathons in 2026:** GDG Civic-Tech program (backend lead), 🥉 **3rd Prize** with NIVARA AI (NSS), PromptWars (solo), IBM Bob 2.0 on lablab.ai (solo)
+- 🔧 Comfortable owning a **backend end-to-end**: API design, caching, AI provider abstraction, graceful fallbacks
+- 📈 Building **quantitative trading systems** in Python on the side
+- 🌱 **Currently sharpening:** C, C++, data structures & algorithms, competitive programming
 
 ---
 
@@ -41,108 +42,66 @@ Conversational weather platform in English and Hindi.
 
 `React` `TypeScript` `Vite` `Tailwind` `Firebase` `PWA`
 
-#### 📂 [Awarna — The Smart Hybrid Organizer](https://awarnaorganiser.web.app/) (Solo)
+#### 📂 [Awarna — The Smart Hybrid Organizer](https://awarnaorganiser.web.app/) (College team project)
 - Pairs a physical indexed binder with a mobile app that tells you **where the paper original physically is** (binder + pocket), not just what it is
-- AI/OCR document scanning with auto-fill
+- AI/OCR document scanning that auto-fills document details
+- Dark UI with gradient accents and glassmorphism components
 
 `Flutter` `OCR` `AI`
 
----
+#### 🗣️ Civic Feedback → Infrastructure Priorities (GDG Program Hackathon, team of 4)
+- Multilingual **Digital Public Good** that aggregates citizen development requests via voice, text, and messaging apps and turns them into infrastructure priorities
+- **My role: backend & integration** on Firebase, working with Gemini, Cloud Speech-to-Text, and Vertex AI
 
-### 🔨 Currently Building
+`Firebase` `Gemini` `Vertex AI` `Speech-to-Text`
 
-- 🏛️ **Civic-tech AI platform (GDG program):** multilingual system that aggregates citizen requests by voice, text, and messaging apps and turns them into infrastructure priorities. I own the **backend & integration** on Firebase with Google's GenAI stack (Gemini, Speech-to-Text, Vertex AI).
-- 🤖 **IBM Bob 2.0 hackathon:** 48-hour solo build, Sept 2026
+#### 🏛️ [NIVARA AI](https://nivara-team-saras.web.app/) — Multilingual Welfare Navigator · 🥉 3rd Prize (NSS)
+*"From need to benefit." Built with Team Saras.*
+- **Won 3rd prize** in the NSS round of the Shrijan Hackathon
+- AI-assisted, multilingual app that helps citizens complete government welfare scheme applications by checking **document readiness** and flagging likely rejection causes before they submit
+
+`AI` `Multilingual` `Firebase Hosting` `Civic Tech`
+
+#### 🎉 [Evently](https://evently-214949745569.asia-south1.run.app/) — AI Event Planner (PromptWars, Solo)
+- Describe a wedding, birthday, or community event, and Evently generates a **personalised event plan**
+- Built solo and deployed on **Google Cloud Run** for the PromptWars challenge
+
+`AI` `Google Cloud Run`
+
+#### 📈 Quantitative Trading Systems *(🚧 in progress)*
+- Moved from Pine Script to **Python** for full control over data and backtesting
+- Yahoo Finance market-data pipeline; weekly/monthly trading horizon
+- Next up: a **NIFTY momentum strategy** and a **crypto order-book microstructure** project
+
+`Python` `yfinance`
 
 ---
 
 ### 🛠️ Tech Stack
 
 **Frontend**<br/>
-
-
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-
-
-
-
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
-
-
-
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-
-
-
-
 ![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-
-
-
-
 ![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
-
-
-
-
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 
-
-
 **Backend & Cloud**<br/>
-
-
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-
-
-
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-
-
-
-
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-
-
-
-
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-
-
-
-
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
 
-
-
 **AI & Languages**<br/>
-
-
 ![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
-
-
-
-
 ![Anthropic](https://img.shields.io/badge/Anthropic_API-191919?style=flat-square&logo=anthropic&logoColor=white)
-
-
-
-
 ![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-
-
-
-
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-
-
-
-
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-
-
 
 ---
 
@@ -155,4 +114,4 @@ Conversational weather platform in English and Hindi.
 
 ---
 
-<p align="center"><i>Outside code: Stoic philosophy, investing, and negotiation.</i></p>
+<p align="center"><i>Outside code: markets and investing, Stoic philosophy, and negotiation.</i></p>
