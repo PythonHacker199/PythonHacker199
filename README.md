@@ -1,117 +1,194 @@
-<h1 align="center">Hi, I'm Suprabha 👋</h1>
-
+<!-- ░░ header ░░ -->
 <p align="center">
-  <b>First-year ECS student at RCOEM · Self-taught full-stack developer</b><br/>
-  I build and ship real products: PWAs, AI-integrated apps, backends, and Python trading systems.
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1f6feb,100:8957e5&height=200&section=header&text=Suprabha%20Ghosh&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=build%20%C2%B7%20break%20%C2%B7%20ship&descSize=18&descAlignY=58" />
 </p>
 
 <p align="center">
-  <a href="mailto:pythonhacker9@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/suprabha-ghosh-a9a164335/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/PythonHacker199"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=620&lines=%24+whoami+%E2%86%92+Suprabha+Ghosh;backend+builder+%C2%B7+AI+integrator;%F0%9F%A5%89+3rd+Prize+%E2%80%94+NIVARA+AI;member+%40+The+CodeBreakers+Club;currently+compiling%3A+JARVIS..." alt="typing intro" />
 </p>
 
+<p align="center">
+  <a href="mailto:pythonhacker9@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=EA4335" /></a>
+  <a href="https://www.linkedin.com/in/suprabha-ghosh-a9a164335/"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" /></a>
+  <img src="https://komarev.com/ghpvc/?username=PythonHacker199&style=for-the-badge&color=1f6feb&label=PROFILE+VIEWS" />
+</p>
+
+```text
+      .--------.        suprabha@PythonHacker199
+     / .------. \       ------------------------
+    / /        \ \      Host      : RCOEM, Nagpur
+    | |        | |      Branch    : ECS, Year 1
+    | |        '-'      Club      : The CodeBreakers Club
+  .-'-'------------.    Role      : backend builder, AI integrator
+  |   .--------.   |    Langs     : Python, C, C++, TypeScript
+  |   | >_ 01  |   |    Stack     : React, FastAPI, Firebase, Flutter
+  |   '--------'   |    Live apps : 5
+  |    [ #  # ]    |    Trophies  : 3rd Prize @ Shrijan (NSS)
+  '----------------'    Building  : JARVIS
+                        Learning  : DSA, competitive programming
+                        Uptime    : shipping since before college
+                        Status    : [||||||||||------] compiling...
+```
+
+> I build things, break them, and fix them before the deadline.
+> First-year ECS at RCOEM. Writing code since before college.
+
 ---
 
-### ⚡ Quick Facts
+## 🔓 `cd ~/codebreakers`
 
-- 🎓 **Electronics & Computer Science Engineering**, Shri Ramdeobaba College of Engineering and Management (RCOEM), Nagpur
-- 🏆 **Hackathons in 2026:** GDG Civic-Tech program (backend lead), 🥉 **3rd Prize** with NIVARA AI (NSS), PromptWars (solo), IBM Bob 2.0 on lablab.ai (solo)
-- 🔧 Comfortable owning a **backend end-to-end**: API design, caching, AI provider abstraction, graceful fallbacks
-- 📈 Building **quantitative trading systems** in Python on the side
-- 🌱 **Currently sharpening:** C, C++, data structures & algorithms, competitive programming
+Joined **The CodeBreakers Club**. I write the minutes for club meetings and applied for the **Technical (frontend + backend)**, **Competitive Programming**, and **Content** domains.
 
 ---
 
-### 🧩 Featured Projects
+## 🛠️ `ls ~/projects`
 
-#### 🌤️ [DhariniGPT](https://dharinigpt.vercel.app) — Bilingual AI Weather Intelligence (Hackathon, Team AETHERX)
-Conversational weather platform in English and Hindi.
-- **My role — the Python backend (FastAPI):** weather/AQI proxy with SQLite caching, geocoding, saved locations, and an AI chat endpoint
-- Designed a **swappable AI provider layer** — OpenAI, Anthropic, or Gemini selectable with a single env variable, tested end-to-end on all three
-- Frontend gracefully falls back to direct Open-Meteo calls if the backend goes down
-- Team-built features: live forecasts and historical trends, US AQI with pollutant breakdown, threshold alerts with 5-minute notifications, a Leaflet live map with wind, rainfall, and USGS earthquake data, and a "living sky" UI that tints to real conditions
+> Tap any project to expand it.
 
-`FastAPI` `Python` `SQLite` `React` `TypeScript` `Leaflet` `Open-Meteo`
+<details>
+<summary><b>🌤️ DhariniGPT</b>: bilingual AI weather intelligence · <i>Team AETHERX · I built the backend</i></summary>
+<br/>
 
-#### ✅ [LIXR Fitness AI](https://lixr-fitness.web.app/) — Habit Tracker PWA (Solo)
-- Offline-first PWA with **Firebase cloud sync**, calendar heatmap, analytics, achievements, and drag-and-drop
-- Custom ink/paper design system with Fraunces + Manrope typography
-- **Three architecture pivots** (React Native/Expo → browser React → Vite PWA), each driven by real deployment and distribution trade-offs
-- Fixed non-trivial bugs in the leveling formula, persistence layer, and heatmap date ranges; optimized bundle size
+<a href="https://dharinigpt.vercel.app"><img src="https://img.shields.io/badge/%E2%96%B6_live-0d1117?style=for-the-badge&logoColor=white" /></a>
 
-`React` `TypeScript` `Vite` `Tailwind` `Firebase` `PWA`
+- **FastAPI backend:** weather/AQI proxy with SQLite caching, geocoding, saved locations, AI chat endpoint
+- **Swappable AI layer:** OpenAI, Anthropic, or Gemini via a single `AI_PROVIDER` env var, tested end-to-end on all three
+- **Built to fail gracefully:** if the backend is down, the frontend calls Open-Meteo directly
+- Team features: forecasts, US AQI, 5-minute alerts, Leaflet live map with wind/rain/USGS quakes, a "living sky" UI
 
-#### 📂 [Awarna — The Smart Hybrid Organizer](https://awarnaorganiser.web.app/) (College team project)
-- Pairs a physical indexed binder with a mobile app that tells you **where the paper original physically is** (binder + pocket), not just what it is
-- AI/OCR document scanning that auto-fills document details
-- Dark UI with gradient accents and glassmorphism components
+```mermaid
+flowchart LR
+  UI[React frontend] -->|"/api/weather"| API[FastAPI]
+  UI -.->|"backend down"| OM[(Open-Meteo)]
+  API --> DB[(SQLite cache)] --> OM
+  API -->|"/api/weather/chat"| P{{AI_PROVIDER}}
+  P --> O[OpenAI]
+  P --> A[Anthropic]
+  P --> G[Gemini]
+```
 
-`Flutter` `OCR` `AI`
+`FastAPI` `Python` `SQLite` `React` `TypeScript` `Leaflet`
 
-#### 🗣️ Civic Feedback → Infrastructure Priorities (GDG Program Hackathon, team of 4)
-- Multilingual **Digital Public Good** that aggregates citizen development requests via voice, text, and messaging apps and turns them into infrastructure priorities
-- **My role: backend & integration** on Firebase, working with Gemini, Cloud Speech-to-Text, and Vertex AI
+</details>
 
-`Firebase` `Gemini` `Vertex AI` `Speech-to-Text`
+<details>
+<summary><b>🏛️ NIVARA AI</b>: multilingual welfare navigator · <i>🥉 3rd Prize, Shrijan (NSS) · Team Saras</i></summary>
+<br/>
 
-#### 🏛️ [NIVARA AI](https://nivara-team-saras.web.app/) — Multilingual Welfare Navigator · 🥉 3rd Prize (NSS)
-*"From need to benefit." Built with Team Saras.*
-- **Won 3rd prize** in the NSS round of the Shrijan Hackathon
-- AI-assisted, multilingual app that helps citizens complete government welfare scheme applications by checking **document readiness** and flagging likely rejection causes before they submit
+<a href="https://nivara-team-saras.web.app/"><img src="https://img.shields.io/badge/%E2%96%B6_live-0d1117?style=for-the-badge&logoColor=white" /></a>
 
-`AI` `Multilingual` `Firebase Hosting` `Civic Tech`
+*"From need to benefit."* AI-assisted, multilingual app that helps citizens complete government welfare scheme applications. It checks **document readiness** and flags likely rejection causes before they submit.
 
-#### 🎉 [Evently](https://evently-214949745569.asia-south1.run.app/) — AI Event Planner (PromptWars, Solo)
-- Describe a wedding, birthday, or community event, and Evently generates a **personalised event plan**
-- Built solo and deployed on **Google Cloud Run** for the PromptWars challenge
+`AI` `Multilingual` `Firebase` `Civic Tech`
+
+</details>
+
+<details>
+<summary><b>🎉 Evently</b>: AI event planner · <i>PromptWars · solo</i></summary>
+<br/>
+
+<a href="https://evently-214949745569.asia-south1.run.app/"><img src="https://img.shields.io/badge/%E2%96%B6_live-0d1117?style=for-the-badge&logoColor=white" /></a>
+
+Describe a wedding, birthday, or community event and Evently generates a **personalised event plan**. Built solo and deployed on **Google Cloud Run**.
 
 `AI` `Google Cloud Run`
 
-#### 📈 Quantitative Trading Systems *(🚧 in progress)*
-- Moved from Pine Script to **Python** for full control over data and backtesting
-- Yahoo Finance market-data pipeline; weekly/monthly trading horizon
-- Next up: a **NIFTY momentum strategy** and a **crypto order-book microstructure** project
+</details>
+
+<details>
+<summary><b>✅ LIXR Fitness AI</b>: offline-first habit tracker PWA · <i>solo</i></summary>
+<br/>
+
+<a href="https://lixr-fitness.web.app/"><img src="https://img.shields.io/badge/%E2%96%B6_live-0d1117?style=for-the-badge&logoColor=white" /></a>
+
+- Firebase cloud sync, calendar heatmap, analytics, achievements, drag-and-drop
+- Custom ink/paper design system (Fraunces + Manrope)
+- **3 architecture pivots:** React Native/Expo → browser React → Vite PWA
+- Fixed bugs in the leveling formula, persistence layer, and heatmap date ranges; trimmed the bundle
+
+`React` `TypeScript` `Vite` `Tailwind` `Firebase` `PWA`
+
+</details>
+
+<details>
+<summary><b>📂 Awarna</b>: the smart hybrid organizer · <i>team project</i></summary>
+<br/>
+
+<a href="https://awarnaorganiser.web.app/"><img src="https://img.shields.io/badge/%E2%96%B6_live-0d1117?style=for-the-badge&logoColor=white" /></a>
+
+A physical indexed binder + a mobile app that tells you **where the paper original physically is** (binder + pocket), not just what it is. AI/OCR scanning auto-fills document details.
+
+`Flutter` `OCR` `AI`
+
+</details>
+
+<details>
+<summary><b>🗣️ Civic Feedback → Infra Priorities</b>: GDG program hackathon · <i>team of 4 · backend lead</i></summary>
+<br/>
+
+Multilingual Digital Public Good that collects citizen requests via voice, text, and messaging apps and ranks them into infrastructure priorities. I own **backend & integration** on Firebase with Gemini, Cloud Speech-to-Text, and Vertex AI.
+
+`Firebase` `Gemini` `Vertex AI` `Speech-to-Text`
+
+</details>
+
+<details>
+<summary><b>🤖 JARVIS</b>: voice-powered AI agent for my laptop · <i>🚧 building now</i></summary>
+<br/>
+
+A voice assistant that can use the terminal, create files, send messages, and operate my Windows laptop. **It acts only after I approve each action.** Runs at zero cost on free APIs (OpenRouter) or local models.
+
+`Python` `LLM agents` `OpenRouter`
+
+</details>
+
+<details>
+<summary><b>📈 Quant trading systems</b>: Python, weekly/monthly horizon · <i>🚧 in progress</i></summary>
+<br/>
+
+Moved from Pine Script to Python for full control over data and backtesting. Yahoo Finance data pipeline. Next up: a **NIFTY momentum strategy** and a **crypto order-book microstructure** project.
 
 `Python` `yfinance`
 
----
-
-### 🛠️ Tech Stack
-
-**Frontend**<br/>
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-000000?style=flat-square&logo=three.js&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-
-**Backend & Cloud**<br/>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-**AI & Languages**<br/>
-![OpenAI](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic_API-191919?style=flat-square&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+</details>
 
 ---
 
-### 📊 GitHub Stats
+## 🏆 `cat quest_log.md`
+
+| Event | What I built | Role | Result |
+|---|---|---|---|
+| Shrijan (NSS) | NIVARA AI | Team Saras | 🥉 **3rd Prize** |
+| PromptWars | Evently | Solo | Live on Cloud Run |
+| GDG Civic-Tech program | Civic feedback platform | Backend lead | Submitted |
+| Hackathon, Team AETHERX | DhariniGPT | Backend | Live on Vercel |
+| IBM Bob 2.0 (lablab.ai) | 48-hour build | Solo | Participated |
+| Titan Watch Face Challenge 2026 | Watch faces in Figma | Solo | Participated |
+
+---
+
+## ⚙️ `which --all tools`
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=PythonHacker199&show_icons=true&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PythonHacker199&layout=compact&hide_border=true" />
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,ts,js,react,vite,tailwind,threejs,flutter,dart,fastapi,firebase,sqlite,gcp,vercel,git,figma,obsidian&perline=10&theme=dark" />
 </p>
 
 ---
 
-<p align="center"><i>Outside code: markets and investing, Stoic philosophy, and negotiation.</i></p>
+## 📡 `git log --stat`
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=PythonHacker199&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://streak-stats.demolab.com?user=PythonHacker199&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PythonHacker199/PythonHacker199/output/github-snake-dark.svg" />
+    <img alt="snake eating my contribution graph" src="https://raw.githubusercontent.com/PythonHacker199/PythonHacker199/output/github-snake.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:8957e5,50:1f6feb,100:0d1117&height=110&section=footer" />
+</p>
